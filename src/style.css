@@ -333,11 +333,6 @@ main {
   gap: 16px;
 }
 
-/* TEMPORARY: hide Google Play until Android store link is ready */
-.store-btn--google-play {
-  display: none !important;
-}
-
 .store-btn {
   display: inline-flex;
   align-items: center;
