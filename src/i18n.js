@@ -51,6 +51,11 @@ function applyTranslations() {
     if (key) el.setAttribute('alt', t(key))
   })
 
+  document.querySelectorAll('[data-i18n-href]').forEach((el) => {
+    const key = el.getAttribute('data-i18n-href')
+    if (key) el.setAttribute('href', t(key))
+  })
+
   document.querySelectorAll('.lang-switch [data-lang]').forEach((btn) => {
     const lang = btn.getAttribute('data-lang')
     btn.setAttribute('aria-pressed', lang === i18next.language ? 'true' : 'false')
